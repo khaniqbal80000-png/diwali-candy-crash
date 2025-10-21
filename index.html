@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Crush Clone 🍬</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <h1>Candy Crush Clone</h1>
+        
+        <div id="game-board"></div>
+
+        <div id="status-panel">
+            <p>Level: <span id="level-display">1</span></p>
+            <p>Score: <span id="score">0</span> / <span id="score-goal">--</span></p>
+            <p>Moves Left: <span id="moves">--</span></p>
+        </div>
+        
+        <div id="start-screen" class="overlay">
+            <h2>CANDY CRUSH!</h2>
+            <p>कम से कम 3 एक जैसी कैंडीज को मैच करें।</p>
+            <p>शुरू करने के लिए क्लिक करें।</p>
+            <button onclick="startGame()">Start Game!</button>
+        </div>
+
+        <div id="game-over-screen" class="overlay" style="display: none;">
+            <h2>GAME OVER! 😔</h2>
+            <p>आपका Score: <span id="final-score">0</span></p>
+            <p>आप Level <span id="final-level">0</span> तक पहुंचे।</p>
+            <button onclick="startGame()">Play Again</button>
+        </div>
+        
+        <div id="level-up-screen" class="overlay" style="display: none;">
+            <h2>LEVEL COMPLETE! ✨</h2>
+            <p>अगले लेवल में जाने के लिए क्लिक करें।</p>
+            <button id="next-level-btn">Next Level</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

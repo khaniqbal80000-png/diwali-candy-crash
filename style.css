@@ -1,0 +1,166 @@
+/* [style.css फ़ाइल में] */
+
+/* 🌌 BODY (Background) को दिवाली रंग दें 🌌 */
+body {
+    /* ... अन्य CSS ... */
+    /* गोल्डन और पर्पल/रेड का मिक्स */
+    background: linear-gradient(to right bottom, #4B0082, #FF8C00, #DAA520); 
+    /* ... अन्य CSS ... */
+}
+
+/* 🎇 H1 (Heading) को गोल्डन चमक दें 🎇 */
+h1 {
+    color: #FFD700; /* Gold */
+    /* ... अन्य CSS ... */
+}
+
+/* ✨ GAME BOARD को और आकर्षक बनाएं ✨ */
+#game-board {
+    /* ... अन्य CSS ... */
+    border: 5px solid #FFD700; /* Gold Border */
+    background-color: rgba(255, 255, 255, 0.2); /* लाइट बैकग्राउंड */
+    /* ... अन्य CSS ... */
+}
+
+/* 💥 SELECTED CANDY को और ज़्यादा चमक दें 💥 */
+.selected {
+    border: 3px solid #FF4500; /* Orange-Red Glow */
+    transform: scale(0.9);
+    box-shadow: 0 0 20px #FF4500; /* ज़्यादा चमक */
+}
+
+/* ⭐ OVERLAY स्क्रीन को फेस्टिव लुक दें ⭐ */
+.overlay h2 {
+    font-size: 3.5em;
+    color: #FFD700; /* Gold */
+    text-shadow: 0 0 15px #FFD700;
+}
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right bottom, #8A2BE2, #DA70D6, #FF69B4); 
+    margin: 0;
+    color: white;
+}
+
+#game-container {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.2);
+    position: relative; 
+}
+
+h1 {
+    color: #FFD700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Game Board Styling */
+#game-board {
+    display: grid;
+    grid-template-rows: repeat(var(--grid-rows), 1fr);
+    grid-template-columns: repeat(var(--grid-cols), 1fr);
+    gap: 2px;
+    border: 5px solid #FFD700;
+    border-radius: 10px;
+    width: fit-content;
+    height: fit-content;
+    margin: 0 auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    position: relative; /* Ensure it's not absolutely positioned */
+    z-index: 5; /* Z-index set lower than overlay */
+}
+
+/* Candy Styling */
+.candy {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5em;
+    cursor: grab;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: transform 0.1s ease-out;
+    user-select: none;
+}
+
+.candy:hover {
+    transform: scale(1.05);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.selected {
+    border: 3px solid #00FFFF;
+    transform: scale(0.9);
+    box-shadow: 0 0 15px #00FFFF;
+}
+
+/* Status Panel */
+#status-panel {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    font-size: 1.2em;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#status-panel span {
+    font-weight: bold;
+    color: #00FF00;
+}
+
+/* Overlay Screens */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    z-index: 1000; /* Start Screen को सबसे ऊपर रखता है */
+}
+
+.overlay h2 {
+    font-size: 3.5em;
+    color: #FF00FF;
+    text-shadow: 0 0 10px #FF00FF;
+}
+
+.overlay p {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.overlay button {
+    padding: 12px 30px;
+    font-size: 1.4em;
+    background-color: #00FFFF;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.overlay button:hover {
+    background-color: #00DCDC;
+    transform: scale(1.05);
+}
